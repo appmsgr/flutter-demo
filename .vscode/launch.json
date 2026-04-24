@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AppMsgr Demo",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=APPMSGR_API_KEY=appmsgr_live_REPLACE_ME",
+        "--dart-define=APPMSGR_TENANT_ID=REPLACE_WITH_YOUR_TENANT_UUID"
+      ]
+    },
+    {
+      "name": "AppMsgr Demo (self-hosted)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=APPMSGR_API_KEY=appmsgr_live_REPLACE_ME",
+        "--dart-define=APPMSGR_TENANT_ID=REPLACE_WITH_YOUR_TENANT_UUID",
+        "--dart-define=APPMSGR_BASE_URL=http://localhost:3010"
+      ]
+    }
+  ]
+}

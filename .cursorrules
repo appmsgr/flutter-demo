@@ -1,0 +1,31 @@
+# AppMsgr Flutter Demo — Cursor AI Rules
+
+See CLAUDE.md for the full project context, SDK quick reference, auth model, real-time
+protocol, REST endpoint list, and extension guide.
+
+## Style conventions in this project
+
+- Dart 3, null-safe, Flutter Riverpod (functional providers)
+- go_router for navigation (ShellRoute with bottom nav)
+- Material 3 (useMaterial3: true, ColorScheme.fromSeed)
+- No comments unless the WHY is non-obvious
+- Features are in lib/features/<name>/ — one folder per tab/pillar
+- Shared widgets in lib/shared/widgets/
+
+## AppMsgr SDK import
+
+```dart
+import 'package:appmsgr_flutter/appmsgr_flutter.dart';
+```
+
+Client is a Riverpod singleton in lib/providers/appmsgr_client.dart.
+Always use `ref.read(appMsgrClientProvider)` for one-off operations.
+Use `ref.watch(...)` for providers that rebuild on change.
+
+## Running
+
+```bash
+flutter run \
+  --dart-define=APPMSGR_API_KEY=appmsgr_live_xxx \
+  --dart-define=APPMSGR_TENANT_ID=your-tenant-uuid
+```
